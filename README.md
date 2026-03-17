@@ -38,14 +38,29 @@ This section aims to support differentiated inventory control, service level set
 
 ![Dashboard Page 1.3](/Screenshot%202026-03-17%20172622.png)
 
-## 2) DEMAND PATTERN VISUALIZATION 
-Section 2 focuses on visualizing demand patterns through time series analysis and monthly product popularity to illustrate the behavioral differences between smooth, erratic, intermittent, and lumpy demand.
-This section enhances interpretability by combining graphical demand trends with monthly top-product analysis, supporting demand characterization and inventory policy validation.
+## 2) PRODUCT PERFORMANCE ANALYSIS 
+Section 2 focuses on evaluating product performance through category, sub category, and product level sales analysis to assess market share, portfolio structure, and revenue contribution. This section is integrated with sales forecasting using the Simple Exponential Smoothing (SES) method implemented in Python.
 
 ![Dashboard Page 2.1](/Screenshot%202026-03-17%20173235.png)
 
-![Dashboard Page 2.2](/Screenshot%202026-03-17%20173235.png)
+![Dashboard Page 2.2](/Screenshot%202026-03-17%20173248.png)
 
-![Dashboard Page 2.3](/Screenshot%202026-03-17%20173235.png)
+![Dashboard Page 2.3](/Screenshot%202026-03-17%20173352.png)
 
-![Dashboard Page 2.4(/Screenshot%202026-03-17%20173235.png)
+![Dashboard Page 2.4](/Screenshot%202026-03-17%20173406.png)
+
+
+## 3) CUSTOMER SEGMENTATION ANALYSIS
+Section 3 focuses on identifying distinct customer segments by analyzing Recency, Frequency, and Monetary (RFM) behavior, applying K-Means clustering, and estimating Customer Lifetime Value (CLV) to inform targeted strategies.
+
+![Dashboard Page 3.1](/Screenshot%202026-03-17%20174321.png)
+
+![Dashboard Page 3.2](/Screenshot%202026-03-17%20174345.png)
+
+
+## 4) GEOGRAPHIC & MARKET ANALYSIS
+Section 4 focuses on regional, state, and city-level performance to guide targeted marketing and advertising strategies. Key metrics include total sales, unique customers, sales per customer, and segment/category performance. The geographic visualization is supported by a dynamic map, allowing users to interactively select and drill down across regions, states, and cities to explore performance in more detail.
+
+![Dashboard Page 4.1](/Screenshot%202026-03-17%20174514.png)
+
+![Dashboard Page 4.2](/Screenshot%202026-03-17%20174524.png)
